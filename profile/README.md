@@ -25,15 +25,7 @@ It is delivered as a fully managed platform, so your team gets the intelligence 
 * [The Packs](https://345intelligence.com/packs/)
 * [FAQ](https://345intelligence.com/faq/)
 * [Fieldbook](https://345intelligence.com/fieldbook/): lessons from building data systems where a wrong number has a real cost
-* [The 345 Report](https://the345report.com/): systems and patterns that solve operational pain at scale
 
 ### About this organization
 
-345 Intelligence is based in Greater Houston, TX. The product code is private. What is public here is the thinking and the assets behind [The 345 Report](https://github.com/345-intelligence/the-345-report).
-
----
-
-### Why "345"?
-345 (three forty-five) refers to 345 kV (kilovolts), the backbone voltage of the electric transmission system in Texas and across most of the United States. These 345 kV lines form the critical interstate highways of the electric grid moving massive amounts of power efficiently from generation sources to load centers.
-
-The name is a direct nod to my background in energy delivery. Here, I am building and learning in public and sharing lessons from the field to help others create reliable operations intelligence systems.
+345 Intelligence is based in Greater Houston, TX. The product code is private.
